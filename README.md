@@ -3,8 +3,13 @@
 > [!NOTE]
 > This repository documents a previous Nextcloud installation. It is not a guide to a currently running service: I have since retired Nextcloud from my homelab and use Copyparty for file sharing.
 
+## How to read this README
+
+The background sections explain Nextcloud and the responsibilities that come with self-hosting. The first-person sections describe what I installed, tried, and learned. Setup values, problems, and workarounds are historical notes from my own installation, not current instructions or universal recommendations; consult the official documentation before planning a new deployment.
+
 ## Contents
 
+- [How to read this README](#how-to-read-this-readme)
 - [My personal cloud experience](#my-personal-cloud-experience)
 - [What is Nextcloud?](#what-is-nextcloud)
 - [Historical installation environment](#historical-installation-environment)
